@@ -183,7 +183,7 @@ export default function DashboardPage() {
                         </div>
                         <div>
                             <h3 className="font-bold text-lg text-slate-800 mb-1">Panic Button</h3>
-                            <p className="text-slate-400 text-xs">Hubungi Duta GenRe</p>
+                            <p className="text-slate-400 text-xs">Hubungi Guru BK</p>
                         </div>
                     </a>
 

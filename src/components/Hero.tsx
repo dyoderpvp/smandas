@@ -27,7 +27,7 @@ export default function Hero() {
           <div className="space-y-8 z-10 w-full">
             <div className="inline-flex items-center gap-2 bg-white/90 backdrop-blur-sm px-4 py-2 rounded-full shadow-sm border border-blue-100 mx-auto">
               <span className="flex h-2 w-2 rounded-full bg-blue-600 animate-pulse"></span>
-              <span className="text-sm font-bold text-blue-800 tracking-wide">Platform Kesehatan Mental Remaja Pertama di Jombang</span>
+              <span className="text-sm font-bold text-blue-800 tracking-wide">Platform Kesehatan Mental Remaja SMAN 12 DEPOK</span>
             </div>
             
             <h1 className="text-4xl md:text-6xl font-extrabold text-slate-900 leading-tight tracking-tight">

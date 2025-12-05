@@ -140,7 +140,7 @@ export default function LoginPage() {
         </form>
         
         <p className="text-center text-xs text-slate-400">
-          © 2025 SEHATI+ • SMAN 1 Rogojampi & BKKBN Jatim
+          © 2025 SEHATI+ • SMAN 12 Depok
         </p>
 
       </div>

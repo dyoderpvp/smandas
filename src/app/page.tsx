@@ -36,7 +36,7 @@ export default function Home() {
                     </Link>
                     <a href="https://wa.me/6281234567890" target="_blank" rel="noopener noreferrer" className="w-full sm:w-auto px-6 py-3 bg-white text-slate-700 border border-slate-200 rounded-xl font-bold text-sm hover:bg-slate-50 transition-all flex items-center justify-center gap-2">
                         <MessageCircle className="w-4 h-4 text-green-500" />
-                        Chat Duta GenRe
+                        Guru BK
                     </a>
                 </div>
             </div>
@@ -59,7 +59,7 @@ export default function Home() {
                     </div>
                     <h3 className="text-xl font-bold text-slate-900 mb-3">Stigma Negatif</h3>
                     <p className="text-slate-600 leading-relaxed">
-                        Siswa seringkali takut masuk ruang BK karena khawatir dianggap &quot;bermasalah&quot; atau &quot;nakal&quot; oleh teman-temannya.
+                        Siswa/i seringkali takut masuk ruang BK karena khawatir dianggap &quot;bermasalah&quot; atau &quot;nakal&quot; oleh teman-temannya.
                     </p>
                 </div>
                 {/* Card 2 */}

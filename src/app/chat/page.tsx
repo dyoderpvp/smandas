@@ -50,7 +50,7 @@ export default function ChatSelectionPage() {
             </div>
           </Link>
 
-          {/* Card B: Kakak GenRe / Guru BK */}
+          {/* Card B: Guru BK */}
           <a 
             href="https://wa.me/6281234567890?text=Halo%20Kak,%20aku%20ingin%20konsultasi%20lewat%20SEHATI%2B"
             target="_blank"
@@ -68,10 +68,10 @@ export default function ChatSelectionPage() {
               
               <div>
                 <h2 className="text-xl font-bold text-slate-900 group-hover:text-green-600 transition-colors">
-                  Kakak GenRe / Guru BK
+                  Guru BK
                 </h2>
                 <p className="text-slate-500 text-sm mt-2 leading-relaxed">
-                  Butuh solusi lebih mendalam? Ngobrol langsung dengan Kakak Duta GenRe atau Guru BK lewat WhatsApp.
+                  Butuh solusi lebih mendalam? Ngobrol langsung dengan Guru BK lewat WhatsApp.
                 </p>
               </div>
 

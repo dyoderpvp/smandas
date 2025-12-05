@@ -23,18 +23,18 @@ export default function Navbar() {
             {/* Logo BKKBN, GenRe, & School */}
             <div className="flex items-center gap-3 border-r border-slate-200 pr-4 mr-2">
                <img 
-                 src="/logo%20nero.jpg" 
-                 alt="SMK Nero" 
+                 src="/2(1).png" 
+                 alt="SMANDAS" 
                  className="h-10 w-auto"
                />
                <div className="h-6 w-px bg-slate-200 mx-1"></div>
                <img 
-                 src="/logo%20bkkbn.webp" 
+                 src="/000.png" 
                  alt="BKKBN" 
                  className="h-10 w-auto"
                />
                <img 
-                 src="/logo%20genre.webp" 
+                 src="/000.png" 
                  alt="GenRe" 
                  className="h-10 w-auto"
                />
@@ -42,7 +42,7 @@ export default function Navbar() {
 
             <div className="flex items-center gap-2">
               {/* REPLACED: Mystery Logo for SEHATI+ */}
-              <MysteryLogo className="w-24 h-10 sm:w-32 sm:h-11" text="SEHATI+" subtext="PREVIEW" />
+              <MysteryLogo className="w-24 h-10 sm:w-32 sm:h-11" text="DYOCODS" subtext="PREVIEW" />
             </div>
           </div>
 
@@ -64,14 +64,14 @@ export default function Navbar() {
                     Curhat AI
                   </Link>
                   <Link href="#" className="block px-4 py-2 text-sm text-text-main hover:bg-bg-soft hover:text-primary">
-                    Curhat Kakak GenRe
+                    Curhat GURU BK
                   </Link>
                 </div>
               </div>
             </div>
 
             <Link href="#" className="text-text-main hover:text-primary font-medium transition-colors">
-              Materi GenRe
+              Edukasi
             </Link>
             <a 
               href="https://smanegeringoro.sch.id/" 

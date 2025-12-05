@@ -10,7 +10,7 @@ const jakarta = Plus_Jakarta_Sans({
 
 export const metadata: Metadata = {
   title: "SEHATI+ | Sistem Ekosistem Hati & Intelegensi",
-  description: "Platform kesehatan mental dan konsultasi untuk pelajar SMA, didukung oleh PIK-R, GenRe, dan BKKBN.",
+  description: "Platform kesehatan mental dan konsultasi untuk pelajar SMA.",
   viewport: {
     width: "device-width",
     initialScale: 0.75,

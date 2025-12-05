@@ -184,7 +184,7 @@ export default function AIChatPage() {
                         className="flex items-center justify-center gap-3 w-full bg-rose-600 hover:bg-rose-700 text-white p-4 rounded-xl shadow-xl shadow-rose-500/30 transition-all font-bold border-2 border-rose-400 ring-4 ring-rose-200"
                     >
                         <Phone className="w-6 h-6 animate-pulse" />
-                        HUBUNGI KAKAK GENRE (DARURAT)
+                        HUBUNGI GURU BK (DARURAT)
                     </a>
                 </div>
             )}

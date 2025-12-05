@@ -32,7 +32,7 @@ export default function Sidebar() {
     { name: 'Dashboard', href: '/dashboard', icon: LayoutGrid },
     { name: 'Konsultasi', href: '/chat', icon: MessageCircle },
     { name: 'Materi GenRe', href: '/materi', icon: BookOpen },
-    { name: 'Profil Sekolah', href: 'https://smanegeringoro.sch.id/', icon: Building, external: true },
+    { name: 'Profil Sekolah', href: 'https://sman12depok-jabar.sch.id/', icon: Building, external: true },
   ];
 
   const adminItems = [
