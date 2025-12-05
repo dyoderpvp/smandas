@@ -116,7 +116,7 @@ export default function Home() {
                         <MessageCircle className="w-6 h-6" />
                     </div>
                     <h3 className="text-xl font-bold text-slate-900 mb-2">Panic Button</h3>
-                    <p className="text-slate-600 text-sm">Integrasi WhatsApp langsung ke PIK-R PILAR untuk bantuan manusia instan.</p>
+                    <p className="text-slate-600 text-sm">Integrasi WhatsApp langsung ke GURU BK untuk bantuan manusia instan.</p>
                 </div>
 
                 {/* Feature 3: Mood Analytics */}
@@ -134,7 +134,7 @@ export default function Home() {
                         <BookOpen className="w-6 h-6" />
                     </div>
                     <h3 className="text-xl font-bold text-slate-900 mb-2">Edukasi Interaktif</h3>
-                    <p className="text-slate-600 text-sm">Modul Triad KRR (Kesehatan Reproduksi, NAPZA, Pernikahan Dini) dengan gaya bahasa remaja.</p>
+                    <p className="text-slate-600 text-sm">Modul Triad KRR (Kesehatan Reproduksi, NAPZA, Pernikahan Dini) dengan gaya bahasa remaja, dan Modul lainnya.</p>
                 </div>
 
                 {/* Feature 5: Privacy First */}
@@ -159,33 +159,33 @@ export default function Home() {
 
             {/* Lead Developer */}
             <div className="max-w-3xl mx-auto bg-slate-800/50 border border-slate-700 rounded-3xl p-6 md:p-8 mb-12 flex flex-col md:flex-row items-center gap-6 hover:bg-slate-800 transition-colors text-center md:text-left">
-                <div className="w-20 h-20 rounded-full bg-gradient-to-r from-blue-500 to-purple-500 flex items-center justify-center font-bold text-2xl shrink-0">Y</div>
+                <div className="w-20 h-20 rounded-full bg-gradient-to-r from-blue-500 to-purple-500 flex items-center justify-center font-bold text-2xl shrink-0">D</div>
                 <div>
-                    <h3 className="text-2xl font-bold mb-1">Muhammad Syarifuddin Yahya</h3>
+                    <h3 className="text-2xl font-bold mb-1">Dyo Dermawan</h3>
                     <p className="text-blue-400 font-medium mb-2">Lead Developer & Founder</p>
-                    <p className="text-slate-400 text-sm">Top 20 AI Talent Hub Universitas Indonesia. Innovator in Technology & Business Startup.</p>
+                    <p className="text-slate-400 text-sm">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Repellendus,</p>
                 </div>
             </div>
 
             {/* Core Team Grid */}
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
                 <div className="bg-slate-800/50 p-6 rounded-3xl border border-slate-700 hover:border-slate-600 transition-colors">
-                    <div className="w-12 h-12 rounded-full bg-teal-500/20 text-teal-400 flex items-center justify-center font-bold mb-4">R</div>
-                    <h4 className="font-bold text-lg">Rozzaq Wahid</h4>
-                    <p className="text-xs text-slate-400 uppercase tracking-wider mb-3">Core Team</p>
-                    <p className="text-slate-300 text-sm">Ketua OSIS SMANERO 2025 & Top 5 Duta GenRe.</p>
+                    <div className="w-12 h-12 rounded-full bg-teal-500/20 text-teal-400 flex items-center justify-center font-bold mb-4">T</div>
+                    <h4 className="font-bold text-lg">Dr. Tuti Herawati, M.Pd</h4>
+                    <p className="text-xs text-slate-400 uppercase tracking-wider mb-3">Kepala Sekolah SMA NEGERI 12 DEPOK</p>
+                    <p className="text-slate-300 text-sm">Ketua OSIS</p>
                 </div>
                 <div className="bg-slate-800/50 p-6 rounded-3xl border border-slate-700 hover:border-slate-600 transition-colors">
                     <div className="w-12 h-12 rounded-full bg-orange-500/20 text-orange-400 flex items-center justify-center font-bold mb-4">S</div>
-                    <h4 className="font-bold text-lg">Salvia Nathaniela</h4>
-                    <p className="text-xs text-slate-400 uppercase tracking-wider mb-3">Core Team</p>
-                    <p className="text-slate-300 text-sm">Finalis Duta GenRe 2025 & Duta Anak Bidang Desa Jombang 2024.</p>
+                    <h4 className="font-bold text-lg">OSIS</h4>
+                    <p className="text-xs text-slate-400 uppercase tracking-wider mb-3">OSIS</p>
+                    <p className="text-slate-300 text-sm">OSIS</p>
                 </div>
                 <div className="bg-slate-800/50 p-6 rounded-3xl border border-slate-700 hover:border-slate-600 transition-colors">
                     <div className="w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 flex items-center justify-center font-bold mb-4">M</div>
-                    <h4 className="font-bold text-lg">M. Saiful Amruhu</h4>
-                    <p className="text-xs text-slate-400 uppercase tracking-wider mb-3">Product Manager</p>
-                    <p className="text-slate-300 text-sm">Duta Anak Partisipasi Jombang 2025 & Juara 2 Duta Anti Narkoba.</p>
+                    <h4 className="font-bold text-lg">OSIS</h4>
+                    <p className="text-xs text-slate-400 uppercase tracking-wider mb-3">OSIS</p>
+                    <p className="text-slate-300 text-sm">OSIS</p>
                 </div>
             </div>
         </div>
@@ -194,29 +194,29 @@ export default function Home() {
       {/* SECTION 5: STARTUP ECOSYSTEM - MOBILE FIX */}
       <section className="py-16 md:py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 text-center">
-            <h2 className="text-2xl font-bold text-slate-900 mb-10">Bagian dari Ekosistem Inovasi Digital</h2>
+            <h2 className="text-2xl font-bold text-slate-900 mb-10">Bagian dari pendukung Inovasi Digital</h2>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8">
                 {/* UPDATE: Use Mystery Logo for PIK-R PILAR */}
                 <div className="flex flex-col items-center p-6 bg-slate-50 rounded-3xl relative overflow-hidden group cursor-pointer">
-                    <MysteryLogo className="w-32 h-32 rounded-2xl mb-4" text="PIK-R" subtext="COMING SOON" />
-                    <h3 className="font-bold text-slate-900">PIK-R PILAR</h3>
-                    <p className="text-sm text-slate-500">Pusat Informasi & Konseling Remaja.</p>
+                    <MysteryLogo className="w-32 h-32 rounded-2xl mb-4" text="SMAN12" subtext="COMING SOON" />
+                    <h3 className="font-bold text-slate-900">SMAN12</h3>
+                    <p className="text-sm text-slate-500">SMAN12 DEPOK</p>
                 </div>
 
                 <div className="flex flex-col items-center p-6 bg-slate-50 rounded-3xl">
-                    <img src="/logo%20pasalku.ai.jpg" alt="Pasalku AI" className="h-12 w-auto mb-4 rounded-lg" />
-                    <h3 className="font-bold text-slate-900">Pasalku.ai</h3>
-                    <p className="text-sm text-slate-500">Asisten Hukum Cerdas berbasis AI.</p>
+                    <img src="/2(1).png" alt="Pasalku AI" className="h-12 w-auto mb-4 rounded-lg" />
+                    <h3 className="font-bold text-slate-900">SMAN12</h3>
+                    <p className="text-sm text-slate-500">SMAN12DEPOK</p>
                 </div>
                 <div className="flex flex-col items-center p-6 bg-slate-50 rounded-3xl">
-                    <img src="/logo%20smartapd.jpg" alt="SmartAPD" className="h-12 w-auto mb-4 rounded-lg" />
-                    <h3 className="font-bold text-slate-900">SmartAPD</h3>
-                    <p className="text-sm text-slate-500">Teknologi IoT & AI untuk Keselamatan Kerja.</p>
+                    <img src="/000.png" alt="SmartAPD" className="h-12 w-auto mb-4 rounded-lg" />
+                    <h3 className="font-bold text-slate-900">SMANDAS</h3>
+                    <p className="text-sm text-slate-500">SMANDAS12</p>
                 </div>
                 <div className="flex flex-col items-center p-6 bg-slate-50 rounded-3xl">
-                    <img src="/logo%20ummigo.png" alt="UMMIGO" className="h-12 w-auto mb-4 object-contain" />
-                    <h3 className="font-bold text-slate-900">UMMIGO</h3>
-                    <p className="text-sm text-slate-500">Chatbot Otomatisasi Customer Service UMKM.</p>
+                    <img src="/000.png" alt="UMMIGO" className="h-12 w-auto mb-4 object-contain" />
+                    <h3 className="font-bold text-slate-900">SMANDAS</h3>
+                    <p className="text-sm text-slate-500">SMANDAS</p>
                 </div>
             </div>
         </div>
@@ -245,7 +245,7 @@ export default function Home() {
                 <div className="bg-white p-6 rounded-2xl border-l-4 border-slate-200 shadow-sm opacity-70">
                     <span className="text-xs font-bold text-slate-400 uppercase">Fase 4</span>
                     <h4 className="font-bold text-slate-900 mt-1">Ekspansi</h4>
-                    <p className="text-xs text-slate-500 mt-2">Implementasi ke 10 SMA di Jombang.</p>
+                    <p className="text-xs text-slate-500 mt-2">Implementasi Sma Negeri 12 Depok.</p>
                 </div>
             </div>
         </div>

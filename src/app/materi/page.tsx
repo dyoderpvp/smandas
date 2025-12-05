@@ -60,7 +60,7 @@ export default function MateriPage() {
                 <div className="relative z-10 max-w-2xl">
                     <div className="inline-flex items-center gap-2 bg-white/20 backdrop-blur-sm px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider mb-6">
                         <BookOpen className="w-4 h-4" />
-                        Pojok Edukasi GenRe
+                        Pojok Edukasi Bimbingan Konseling
                     </div>
                     <h1 className="text-3xl md:text-5xl font-extrabold mb-6 leading-tight">
                         Pintar Itu Seksi,<br/>Sehat Itu Keren.

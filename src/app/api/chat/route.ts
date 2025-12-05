@@ -11,14 +11,14 @@ const geminiKeys = [
     process.env.GEMINI_API_KEY, // Fallback
 ].filter(Boolean) as string[]; // Hapus yang undefined
 
-// Fungsi untuk mencoba kunci satu per satu
+/* Fungsi untuk mencoba kunci satu per satu
 async function tryGenerateWithGemini(message: string, systemPrompt: string) {
     let lastError;
 
     for (const key of geminiKeys) {
         try {
             const genAI = new GoogleGenerativeAI(key);
-            const model = genAI.getGenerativeModel({ model: "gemini-pro" });
+            const model = genAI.getGenerativeModel({ model: "gemini-1.5-flash" });
             
             const chat = model.startChat({
                 history: [
@@ -36,6 +36,36 @@ async function tryGenerateWithGemini(message: string, systemPrompt: string) {
             console.warn(`⚠️ Kunci ${key.substring(0, 5)}... gagal:`, error.message);
             lastError = error;
             // Lanjut ke kunci berikutnya
+        }
+    }
+    throw lastError || new Error("Semua kunci Gemini gagal.");
+}*/
+
+async function tryGenerateWithGemini(message: string, systemPrompt: string) {
+    let lastError;
+
+    for (const key of geminiKeys) {
+        try {
+            const genAI = new GoogleGenerativeAI(key);
+
+            // MODEL BARU WAJIB!
+            const model = genAI.getGenerativeModel({ model: "gemini-2.5-flash" });
+
+            const chat = model.startChat({
+                history: [
+                    { role: "user", parts: [{ text: systemPrompt }] },
+                    { role: "model", parts: [{ text: "Siap! Aku Sobat SEHATI. Aku mengerti." }] }
+                ]
+            });
+
+            const result = await chat.sendMessage(message);
+            const response = result.response.text();
+
+            if (response) return response;
+
+        } catch (error: any) {
+            console.warn(`⚠️ Kunci ${key.substring(0, 5)}... gagal:`, error.message);
+            lastError = error;
         }
     }
     throw lastError || new Error("Semua kunci Gemini gagal.");

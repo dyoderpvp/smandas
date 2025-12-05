@@ -23,7 +23,7 @@ try {
 
     // 2. Initialize Gemini
     const genAI = new GoogleGenerativeAI(apiKey);
-    const model = genAI.getGenerativeModel({ model: "gemini-pro" });
+    const model = genAI.getGenerativeModel({ model: "gemini-2.5-flash" });
 
     // 3. Test Connection
     console.log("🔄 Testing connection to Google Gemini...");

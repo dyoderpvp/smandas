@@ -178,7 +178,7 @@ export default function AIChatPage() {
             {showPanic && (
                 <div className="absolute bottom-full left-0 right-0 mb-4 animate-bounce-in px-2">
                     <a 
-                        href="https://wa.me/6281234567890?text=Halo%20Kak%20GenRe,%20aku%20butuh%20bantuan%20darurat.%20Aku%20merasa%20tidak%20aman."
+                        href="https://wa.me/6287742525494?text=Halo%20Guru%20BK,%20aku%20butuh%20bantuan%20darurat.%20Aku%20merasa%20tidak%20aman."
                         target="_blank"
                         rel="noopener noreferrer"
                         className="flex items-center justify-center gap-3 w-full bg-rose-600 hover:bg-rose-700 text-white p-4 rounded-xl shadow-xl shadow-rose-500/30 transition-all font-bold border-2 border-rose-400 ring-4 ring-rose-200"

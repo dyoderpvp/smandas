@@ -58,8 +58,8 @@ export const counselingRequests: CounselingRequest[] = [
 ];
 
 export const userProfile = {
-  name: 'Yahya (Kamu)',
-  grade: 'XI RPL 1',
+  name: 'Dyo (Kamu)',
+  grade: 'XI B1',
   bio: 'Suka coding dan futsal. Trying to be positive! ✨',
   badges: [
     { id: '1', name: 'GenRe Warrior', icon: '🎗️', color: 'bg-yellow-100 text-yellow-700' },
@@ -69,6 +69,6 @@ export const userProfile = {
   history: [
     { id: '1', mood: '🤩', note: 'Menang lomba futsal!', date: 'Hari ini, 14:00' },
     { id: '2', mood: '😐', note: 'Ulangan harian susah...', date: 'Kemarin, 09:00' },
-    { id: '3', mood: '😔', note: 'Berantem sama adek.', date: '26 Nov, 20:00' },
+    { id: '3', mood: '😔', note: 'Berantem sama kakak.', date: '26 Nov, 20:00' },
   ] as MoodLog[]
 };

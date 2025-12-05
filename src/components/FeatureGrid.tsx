@@ -11,7 +11,7 @@ const features = [
     borderColor: "border-blue-100"
   },
   {
-    title: "Konselor Sebaya",
+    title: "Konselor",
     description: "Ngobrol langsung dengan teman PIK-R yang terlatih. Cerita lebih nyambung sesama remaja.",
     icon: Users,
     color: "bg-yellow-100 text-yellow-600",

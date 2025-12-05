@@ -19,7 +19,7 @@ const model = genAI.getGenerativeModel({ model: "text-embedding-004" });
 // DATA PENGETAHUAN AWAL (Bisa ditambah dari PDF/Doc nantinya)
 const INITIAL_KNOWLEDGE = [
     {
-        content: "Sobat SEHATI adalah asisten AI teman curhat (peer counselor) untuk remaja SMANERO (SMAN Ngoro Jombang). Dibuat untuk mendengarkan tanpa menghakimi.",
+        content: "Sobat SEHATI adalah asisten AI teman curhat (peer counselor) untuk remaja SMANDAS (SMAN 12 Depok). Dibuat untuk mendengarkan tanpa menghakimi.",
         metadata: { topic: "identity" }
     },
     {
@@ -27,7 +27,7 @@ const INITIAL_KNOWLEDGE = [
         metadata: { topic: "triad_krr" }
     },
     {
-        content: "PIK-R (Pusat Informasi dan Konseling Remaja) di SMAN Ngoro adalah wadah bagi siswa untuk berkonsultasi masalah remaja. Konseling bersifat rahasia dan ditangani oleh Konselor Sebaya serta Guru BK.",
+        content: "PIK-R (Pusat Informasi dan Konseling Remaja) di SMAN 12 Depok adalah wadah bagi siswa untuk berkonsultasi masalah remaja. Konseling bersifat rahasia dan ditangani oleh Guru BK.",
         metadata: { topic: "pik_r" }
     },
     {

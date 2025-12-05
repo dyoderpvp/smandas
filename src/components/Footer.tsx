@@ -46,17 +46,17 @@ export default function Footer() {
              <div className="bg-slate-50 rounded-2xl p-8 border border-slate-100 inline-block">
                 <div className="flex items-center gap-4">
                     <img 
-                      src="/logo%20ummigo.png" 
+                      src="/2(1).png" 
                       alt="Ummigo" 
                       className="h-10 w-auto hover:scale-105 transition-transform opacity-80 hover:opacity-100" 
                     />
                     <img 
-                      src="/logo%20pasalku.ai.jpg" 
+                      src="/000.png" 
                       alt="Pasalku AI" 
                       className="h-10 w-auto hover:scale-105 transition-transform opacity-80 hover:opacity-100 rounded-md" 
                     />
                     <img 
-                      src="/logo%20smartapd.jpg" 
+                      src="/000.png" 
                       alt="SmartAPD" 
                       className="h-10 w-auto hover:scale-105 transition-transform opacity-80 hover:opacity-100 rounded-md" 
                     />
@@ -64,7 +64,7 @@ export default function Footer() {
              </div>
              <div className="mt-6 flex items-start gap-3 text-sm text-slate-500">
                 <MapPin className="w-5 h-5 text-slate-400 mt-0.5 shrink-0" />
-                <p>SMAN Negeri Ngoro<br/>Jombang, Jawa Timur</p>
+                <p>SMAN Negeri 12<br/>Depok, Jawa Barat</p>
              </div>
           </div>
 
@@ -72,7 +72,7 @@ export default function Footer() {
         
         {/* Bottom Copyright */}
         <div className="border-t border-slate-100 pt-8 text-center text-slate-400 text-sm">
-          <p>&copy; 2025 SMAN Ngoro Jombang. All rights reserved.</p>
+          <p>&copy; 2025 SMAN Ngoro 12 Depok. All rights reserved.</p>
         </div>
       </div>
     </footer>

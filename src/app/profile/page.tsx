@@ -15,12 +15,12 @@ export default function ProfilePage() {
         setUser(JSON.parse(storedUser));
       } else {
           // Fallback for viewing without login
-          setUser({ name: 'Sobat Sehati', role: 'student', class: 'XI MIPA 3' });
+          setUser({ name: 'Sobat Sehati', role: 'student', class: 'XI B1' });
       }
     } catch (error) {
       console.error("Profile Error Parsing JSON:", error);
       localStorage.removeItem('sehati_user');
-      setUser({ name: 'Sobat Sehati', role: 'student', class: 'XI MIPA 3' });
+      setUser({ name: 'Sobat Sehati', role: 'student', class: 'XI B1' });
     }
   }, []);
 
@@ -49,7 +49,7 @@ export default function ProfilePage() {
             <div>
                 <h1 className="text-2xl font-bold">{user?.name || 'Sobat Sehati'}</h1>
                 <p className="text-blue-100 text-sm bg-blue-800/30 inline-block px-3 py-1 rounded-full mt-1 border border-blue-500/30">
-                    {user?.class || 'Kelas XI MIPA 3'}
+                    {user?.class || 'Kelas XI B1'}
                 </p>
             </div>
         </div>

@@ -90,7 +90,7 @@ export default function Sidebar() {
             </div>
             <div className="overflow-hidden">
                 <p className="text-sm font-bold text-slate-800 truncate">{userName}</p>
-                <p className="text-xs text-slate-500 truncate">{userRole === 'admin' ? 'Duta GenRe' : 'Siswa SMANERO'}</p>
+                <p className="text-xs text-slate-500 truncate">{userRole === 'admin' ? 'Guru BK' : 'Siswa SMANDAS'}</p>
             </div>
         </div>
         

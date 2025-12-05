@@ -38,7 +38,7 @@ export default function Hero() {
             </h1>
             
             <p className="text-lg text-slate-700 max-w-2xl mx-auto leading-relaxed font-medium">
-              Ruang aman untuk bercerita, belajar, dan tumbuh. Didukung oleh AI cerdas dan konselor sebaya yang mengerti kamu. Privasi 100% terjaga.
+              Ruang aman untuk bercerita, belajar, dan tumbuh. Didukung oleh AI cerdas dan konselor yang mengerti kamu. Privasi 100% terjaga.
             </p>
             
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
